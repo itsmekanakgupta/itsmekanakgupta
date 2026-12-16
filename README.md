@@ -1,5 +1,5 @@
 <!-- Future banner: add assets/banner.png here, above the title. -->
-<h1 align="center">Kanak Gupta, in no particular order. 😎</h1>
+![Kanak Gupta](https://raw.githubusercontent.com/itsmekanakgupta/itsmekanakgupta/main/assets/stickers/banner.gif)
 
 <p align="center">
   <picture>
